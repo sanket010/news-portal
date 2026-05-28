@@ -23,7 +23,7 @@ const Sidebar = ({view}) => {
   }
   return (
     <>
-      <div className="hidden lg:block flex flex-col lg:h-screen md:h-200 w-[17%] bg-[#1C2059] text-white items-center md:pt-20 lg:pt-30 fixed left-0">
+      <div className="hidden lg:flex flex-col lg:h-screen md:h-200 w-[17%] bg-[#1C2059] text-white items-center md:pt-20 lg:pt-30 fixed left-0">
         <div className=" w-full pb-3">
           <div
             href="dashbord"
@@ -152,7 +152,7 @@ const Sidebar = ({view}) => {
         </div>
       </div>
       {view && (
-        <div className="fixed bg-[#1C2059] text-white h-250 z-100 pt-20 p-4 lg:hidden">
+        <div className="fixed bg-[#1C2059] text-white h-250 z-50 pt-20 p-4 lg:hidden">
           <div className=" w-full pb-3">
             <Link
               to="dashbord"
